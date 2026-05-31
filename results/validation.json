@@ -1,0 +1,30 @@
+{
+  "GDP_growth_RMSE_pp": 2.547,
+  "GDP_growth_correlation": 0.495,
+  "TFP_growth_RMSE_pp": 2.547,
+  "TFP_growth_correlation": 0.137,
+  "mean_TFP_growth_model_pct": 1.232,
+  "mean_TFP_growth_data_pct": 0.518,
+  "TFP_contribution_share": {
+    "2001-2010": {
+      "model": 0.141,
+      "data_APO": -0.051
+    },
+    "2011-2015": {
+      "model": 0.288,
+      "data_APO": 0.174
+    },
+    "2016-2020": {
+      "model": 0.212,
+      "data_APO": 0.251
+    },
+    "2016-2023": {
+      "model": 0.202,
+      "data_APO": 0.245
+    }
+  },
+  "world_bank_anchor": {
+    "2011-2015": 0.336,
+    "2016-2020": 0.435
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "monte_carlo": {
+    "median": 11.26,
+    "mean": 12.24,
+    "sd": 4.83,
+    "hpd90": [
+      5.66,
+      18.67
+    ],
+    "p05": 6.59,
+    "p95": 20.91
+  },
+  "tornado": {
+    "base_gain": 11.93,
+    "rows": [
+      {
+        "param": "psi",
+        "low": -3.61,
+        "high": 4.04,
+        "swing": 7.66
+      },
+      {
+        "param": "omega",
+        "low": -2.67,
+        "high": 2.85,
+        "swing": 5.52
+      },
+      {
+        "param": "theta",
+        "low": -2.52,
+        "high": 2.91,
+        "swing": 5.43
+      },
+      {
+        "param": "lambda",
+        "low": -0.92,
+        "high": 1.2,
+        "swing": 2.12
+      },
+      {
+        "param": "g_H",
+        "low": -0.27,
+        "high": 0.27,
+        "swing": 0.54
+      },
+      {
+        "param": "alpha",
+        "low": -0.19,
+        "high": 0.21,
+        "swing": 0.4
+      },
+      {
+        "param": "delta_AI",
+        "low": -0.13,
+        "high": 0.11,
+        "swing": 0.24
+      },
+      {
+        "param": "eta",
+        "low": -0.11,
+        "high": 0.11,
+        "swing": 0.22
+      },
+      {
+        "param": "epsilon",
+        "low": 0.0,
+        "high": 0.0,
+        "swing": 0.0
+      },
+      {
+        "param": "xi",
+        "low": 0.0,
+        "high": 0.0,
+        "swing": 0.0
+      }
+    ]
+  },
+  "sobol": {
+    "first_order": {
+      "eta": 0.002,
+      "psi": 0.5,
+      "theta": 0.255,
+      "lambda": 0.054,
+      "epsilon": 0.0,
+      "xi": 0.0,
+      "omega": 0.222,
+      "alpha": 0.002,
+      "g_H": 0.012,
+      "delta_AI": -0.003
+    },
+    "total_effect": {
+      "eta": 0.0,
+      "psi": 0.487,
+      "theta": 0.233,
+      "lambda": 0.065,
+      "epsilon": 0.0,
+      "xi": 0.0,
+      "omega": 0.214,
+      "alpha": 0.002,
+      "g_H": 0.003,
+      "delta_AI": 0.001
+    },
+    "variance": 41.822
+  }
+}

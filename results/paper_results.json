@@ -1,0 +1,300 @@
+{
+  "empirical_moments": {
+    "sample": "2000-2024 (annual)",
+    "n_years": 25,
+    "consumption_final_over_Y": 0.689,
+    "consumption_household_over_Y": 0.6059,
+    "investment_over_Y": 0.3306,
+    "government_over_Y": 0.0831,
+    "exports_over_Y": 0.7108,
+    "imports_over_Y": 0.7257,
+    "trade_openness_over_Y": 1.4365,
+    "GERD_over_Y_mean": 0.00334,
+    "GERD_over_Y_latest": 0.00415,
+    "avg_real_GDP_growth": 0.0633,
+    "avg_TFP_growth": 0.0054,
+    "avg_output_growth_APO": 0.0673,
+    "TFP_contribution_share_mean": 0.01,
+    "TFP_contribution_share_iqr": [
+      -0.1653,
+      0.3039
+    ],
+    "capital_income_share": 0.6,
+    "labor_income_share": 0.4166,
+    "IT_capital_growth_mean": 0.1945,
+    "avg_real_interest_rate": 0.0225
+  },
+  "ai_series_info": {
+    "adoption_logistic": {
+      "a_max": 1.0,
+      "rate": 0.17391336966223223,
+      "t0": 2034.9304923760894
+    },
+    "AI_adoption_2024": 0.13,
+    "AI_adoption_2016": 0.0358,
+    "AI_capital_scale_usdbn_per_index": 0.78634,
+    "AI_capital_2000_usdbn": 0.00016,
+    "AI_capital_2023_usdbn": 0.75,
+    "AI_capital_CAGR": 0.4438,
+    "digital_capital_CAGR": 0.2195,
+    "knowledge_stock_CAGR": 0.0817,
+    "delta_AI": 0.2,
+    "delta_A": 0.02
+  },
+  "posteriors": {
+    "eta": {
+      "prior": "beta(2.0, 40.0)",
+      "posterior_mean": 0.0046,
+      "posterior_sd": 0.0011,
+      "hpd90": [
+        0.0028,
+        0.0063
+      ],
+      "rhat": 1.0,
+      "ess": 30713
+    },
+    "psi": {
+      "prior": "beta(2.0, 65.0)",
+      "posterior_mean": 0.0206,
+      "posterior_sd": 0.0143,
+      "hpd90": [
+        0.0009,
+        0.0399
+      ],
+      "rhat": 1.0062,
+      "ess": 854
+    },
+    "theta": {
+      "prior": "beta(3.0, 2.0)",
+      "posterior_mean": 0.6539,
+      "posterior_sd": 0.1111,
+      "hpd90": [
+        0.4729,
+        0.8383
+      ],
+      "rhat": 1.0052,
+      "ess": 462
+    },
+    "lambda": {
+      "prior": "beta(2.0, 6.0)",
+      "posterior_mean": 0.203,
+      "posterior_sd": 0.0986,
+      "hpd90": [
+        0.0344,
+        0.348
+      ],
+      "rhat": 1.0081,
+      "ess": 503
+    },
+    "epsilon": {
+      "prior": "gamma(4.0, 0.25)",
+      "posterior_mean": 0.9107,
+      "posterior_sd": 0.3234,
+      "hpd90": [
+        0.3715,
+        1.4207
+      ],
+      "rhat": 1.0068,
+      "ess": 668
+    },
+    "xi": {
+      "prior": "gamma(4.0, 0.25)",
+      "posterior_mean": 0.9379,
+      "posterior_sd": 0.3597,
+      "hpd90": [
+        0.3721,
+        1.5293
+      ],
+      "rhat": 1.0043,
+      "ess": 848
+    }
+  },
+  "bayes_diagnostics": {
+    "n_chains": 4,
+    "draws_per_chain": 80000,
+    "burn_in_frac": 0.5,
+    "mean_acceptance_rate": 0.333,
+    "max_rhat": 1.0081,
+    "min_ess": 462,
+    "data_targets": {
+      "psi": [
+        -0.08214,
+        0.06173
+      ],
+      "ratio_theta_1mlam": [
+        0.82538,
+        0.12
+      ],
+      "lambda": [
+        0.22619,
+        0.21868
+      ],
+      "eta": [
+        0.00432,
+        0.00108
+      ],
+      "epsilon": [
+        1.0,
+        0.45
+      ],
+      "xi": [
+        1.0,
+        0.6
+      ]
+    }
+  },
+  "scenario_summary": {
+    "calibrated_omega": 0.0564,
+    "baseline_avg_growth": 0.0393,
+    "GDP_level_gain_2040_pct_baseline": 0.0,
+    "trend_growth_dev_2040_pp_baseline": 0.0,
+    "peak_growth_dev_pp_baseline": 0.0,
+    "GDP_level_gain_2040_pct_S1_highRD": 8.77,
+    "trend_growth_dev_2040_pp_S1_highRD": 0.819,
+    "peak_growth_dev_pp_S1_highRD": 0.727,
+    "GDP_level_gain_2040_pct_S2_optimisticAI": 2.44,
+    "trend_growth_dev_2040_pp_S2_optimisticAI": 0.093,
+    "peak_growth_dev_pp_S2_optimisticAI": 0.218,
+    "GDP_level_gain_2040_pct_S3_comprehensive": 11.93,
+    "trend_growth_dev_2040_pp_S3_comprehensive": 0.91,
+    "peak_growth_dev_pp_S3_comprehensive": 0.99,
+    "GDP_level_gain_2040_pct_S4_stagnation": -7.86,
+    "trend_growth_dev_2040_pp_S4_stagnation": -0.61,
+    "peak_growth_dev_pp_S4_stagnation": -0.187
+  },
+  "validation": {
+    "GDP_growth_RMSE_pp": 2.547,
+    "GDP_growth_correlation": 0.495,
+    "TFP_growth_RMSE_pp": 2.547,
+    "TFP_growth_correlation": 0.137,
+    "mean_TFP_growth_model_pct": 1.232,
+    "mean_TFP_growth_data_pct": 0.518,
+    "TFP_contribution_share": {
+      "2001-2010": {
+        "model": 0.141,
+        "data_APO": -0.051
+      },
+      "2011-2015": {
+        "model": 0.288,
+        "data_APO": 0.174
+      },
+      "2016-2020": {
+        "model": 0.212,
+        "data_APO": 0.251
+      },
+      "2016-2023": {
+        "model": 0.202,
+        "data_APO": 0.245
+      }
+    },
+    "world_bank_anchor": {
+      "2011-2015": 0.336,
+      "2016-2020": 0.435
+    }
+  },
+  "uncertainty": {
+    "monte_carlo": {
+      "median": 11.26,
+      "mean": 12.24,
+      "sd": 4.83,
+      "hpd90": [
+        5.66,
+        18.67
+      ],
+      "p05": 6.59,
+      "p95": 20.91
+    },
+    "tornado": {
+      "base_gain": 11.93,
+      "rows": [
+        {
+          "param": "psi",
+          "low": -3.61,
+          "high": 4.04,
+          "swing": 7.66
+        },
+        {
+          "param": "omega",
+          "low": -2.67,
+          "high": 2.85,
+          "swing": 5.52
+        },
+        {
+          "param": "theta",
+          "low": -2.52,
+          "high": 2.91,
+          "swing": 5.43
+        },
+        {
+          "param": "lambda",
+          "low": -0.92,
+          "high": 1.2,
+          "swing": 2.12
+        },
+        {
+          "param": "g_H",
+          "low": -0.27,
+          "high": 0.27,
+          "swing": 0.54
+        },
+        {
+          "param": "alpha",
+          "low": -0.19,
+          "high": 0.21,
+          "swing": 0.4
+        },
+        {
+          "param": "delta_AI",
+          "low": -0.13,
+          "high": 0.11,
+          "swing": 0.24
+        },
+        {
+          "param": "eta",
+          "low": -0.11,
+          "high": 0.11,
+          "swing": 0.22
+        },
+        {
+          "param": "epsilon",
+          "low": 0.0,
+          "high": 0.0,
+          "swing": 0.0
+        },
+        {
+          "param": "xi",
+          "low": 0.0,
+          "high": 0.0,
+          "swing": 0.0
+        }
+      ]
+    },
+    "sobol": {
+      "first_order": {
+        "eta": 0.002,
+        "psi": 0.5,
+        "theta": 0.255,
+        "lambda": 0.054,
+        "epsilon": 0.0,
+        "xi": 0.0,
+        "omega": 0.222,
+        "alpha": 0.002,
+        "g_H": 0.012,
+        "delta_AI": -0.003
+      },
+      "total_effect": {
+        "eta": 0.0,
+        "psi": 0.487,
+        "theta": 0.233,
+        "lambda": 0.065,
+        "epsilon": 0.0,
+        "xi": 0.0,
+        "omega": 0.214,
+        "alpha": 0.002,
+        "g_H": 0.003,
+        "delta_AI": 0.001
+      },
+      "variance": 41.822
+    }
+  }
+}

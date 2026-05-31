@@ -1,0 +1,25 @@
+{
+  "sample": "2000-2024 (annual)",
+  "n_years": 25,
+  "consumption_final_over_Y": 0.689,
+  "consumption_household_over_Y": 0.6059,
+  "investment_over_Y": 0.3306,
+  "government_over_Y": 0.0831,
+  "exports_over_Y": 0.7108,
+  "imports_over_Y": 0.7257,
+  "trade_openness_over_Y": 1.4365,
+  "GERD_over_Y_mean": 0.00334,
+  "GERD_over_Y_latest": 0.00415,
+  "avg_real_GDP_growth": 0.0633,
+  "avg_TFP_growth": 0.0054,
+  "avg_output_growth_APO": 0.0673,
+  "TFP_contribution_share_mean": 0.01,
+  "TFP_contribution_share_iqr": [
+    -0.1653,
+    0.3039
+  ],
+  "capital_income_share": 0.6,
+  "labor_income_share": 0.4166,
+  "IT_capital_growth_mean": 0.1945,
+  "avg_real_interest_rate": 0.0225
+}

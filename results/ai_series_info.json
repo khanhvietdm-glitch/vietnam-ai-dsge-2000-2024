@@ -1,0 +1,17 @@
+{
+  "adoption_logistic": {
+    "a_max": 1.0,
+    "rate": 0.17391336966223223,
+    "t0": 2034.9304923760894
+  },
+  "AI_adoption_2024": 0.13,
+  "AI_adoption_2016": 0.0358,
+  "AI_capital_scale_usdbn_per_index": 0.78634,
+  "AI_capital_2000_usdbn": 0.00016,
+  "AI_capital_2023_usdbn": 0.75,
+  "AI_capital_CAGR": 0.4438,
+  "digital_capital_CAGR": 0.2195,
+  "knowledge_stock_CAGR": 0.0817,
+  "delta_AI": 0.2,
+  "delta_A": 0.02
+}
