@@ -40,7 +40,7 @@ def _load(name):
 def fig_validation():
     v = pd.read_csv(RESULTS / "validation_series.csv")
     vj = _load("validation.json")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 3.6))
+    fig, ax = plt.subplots(1, 2, figsize=(11.5, 4.0))
     ax[0].plot(v.year, v.gdp_growth_actual, "o-", color="black", lw=1.6, ms=4, label="Actual (APO/WB)")
     ax[0].plot(v.year, v.gdp_growth_model, "s--", color="red", lw=1.6, ms=3, label="Model-implied")
     ax[0].set_title(f"(a) Real GDP growth — corr={vj['GDP_growth_correlation']}, "
@@ -107,7 +107,7 @@ def fig_tornado():
     names = [r["param"] for r in rows][::-1]
     swings = [r["swing"] for r in rows][::-1]
     base = u["tornado"]["base_gain"]
-    fig, ax = plt.subplots(figsize=(7, 4.2))
+    fig, ax = plt.subplots(figsize=(8.0, 4.0))
     ax.barh(names, swings, color="tab:blue", alpha=0.8)
     ax.set_xlabel("Swing in 2040 GDP gain (pp) for ±1 sd")
     ax.set_title(f"Figure V2. Tornado sensitivity (base gain = {base:.1f}%)")
@@ -117,7 +117,7 @@ def fig_tornado():
 def fig_montecarlo():
     gains = np.load(RESULTS / "mc_gains.npy")
     u = _load("uncertainty.json")["monte_carlo"]
-    fig, ax = plt.subplots(figsize=(7, 4.2))
+    fig, ax = plt.subplots(figsize=(8.0, 4.0))
     ax.hist(gains, bins=60, color="tab:blue", alpha=0.75, density=True)
     ax.axvline(u["median"], color="red", lw=2, label=f"median {u['median']}%")
     ax.axvline(u["hpd90"][0], color="black", ls="--", lw=1.4,
@@ -134,7 +134,7 @@ def fig_sobol():
     s1, st = sob["first_order"], sob["total_effect"]
     keys = sorted(st, key=lambda k: st[k], reverse=True)
     x = np.arange(len(keys))
-    fig, ax = plt.subplots(figsize=(7.2, 4.2))
+    fig, ax = plt.subplots(figsize=(8.4, 4.0))
     ax.bar(x - 0.2, [max(s1[k], 0) for k in keys], 0.38, label="First-order $S_i$", color="tab:blue")
     ax.bar(x + 0.2, [max(st[k], 0) for k in keys], 0.38, label="Total-effect $S_{Ti}$", color="tab:orange")
     ax.set_xticks(x); ax.set_xticklabels(keys, rotation=20)
@@ -145,7 +145,7 @@ def fig_sobol():
 
 def fig_ai_series():
     s = pd.read_csv(DATA / "constructed_ai_series.csv")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 3.6))
+    fig, ax = plt.subplots(1, 2, figsize=(11.5, 4.0))
     ax[0].plot(s.year, s.AI_capital_K_AI_usdbn, "o-", color="tab:purple", ms=3)
     ax[0].set_title("(a) Constructed AI capital stock"); ax[0].set_ylabel("US$ bn (real)")
     ax[0].set_xlabel("Year")
